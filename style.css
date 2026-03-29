@@ -82,7 +82,7 @@ pre {
     margin-top: 10px;
 }
 
-/* Футер */
+
 .footer {
     margin-top: 50px;
     padding-top: 20px;
@@ -117,7 +117,7 @@ pre {
     transform: scale(1.1);
 }
 
-/* Адаптивность */
+
 @media (max-width: 600px) {
     header { flex-direction: column; text-align: center; }
     .footer { flex-direction: column; gap: 20px; }
