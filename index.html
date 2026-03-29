@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Nadezhda Yarmolich</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="my-photo.jpg" alt="Nadezhda Yarmolich" class="cv-photo">
+            <div class="header-info">
+                <h1>Nadezhda Yarmolich</h1>
+                <p class="subtitle">Junior Java Developer</p>
+                <div class="contacts">
+                    <span>Email: yarmolikh74@gmail.com</span> | 
+                    <span>Minsk, Belarus</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section>
+                <h2>About Me</h2>
+                <p>I am a student at RS School, currently learning Java. I am passionate about solving logical problems and building structured, clean code. I enjoy learning new technologies and improving my programming skills.</p>
+            </section>
+
+            <section>
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <p><strong>Hard Skills:</strong> Java, Git, GitHub, IntelliJ IDEA, VS Code</p>
+                    <p><strong>Soft Skills:</strong> Teamwork, Time Management, Adaptability</p>
+                    <p><strong>Languages:</strong> Russian (Native), English (A2/B1)</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Projects</h2>
+                <div class="project-card">
+                    <h3>Simple Palindrome Checker</h3>
+                    <p>A basic Java method to check if a string is a palindrome.</p>
+<pre><code>
+public boolean isPalindrome(String s) {
+    String clean = s.toLowerCase();
+    return clean.equals(new StringBuilder(clean).reverse().toString());
+}
+</code></pre>
+                </div>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+                <p><strong>BSUIR</strong> — Student (2024 - 2028)</p>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-left">
+                <span>© 2026</span>
+                <a href="https://github.com/yarrmolich" target="_blank" class="gh-link">
+                    GitHub: yarrmolich
+                </a>
+            </div>
+            
+           <a href="https://rs.school/courses/javascript-preschool" target="_blank">
+    <img src="https://rs.school/images/rs_school_js.png" alt="RS School Logo" class="rs-logo">
+</a>
+            </a>
+        </footer>
+    </div>
+
+</body>
+</html>
